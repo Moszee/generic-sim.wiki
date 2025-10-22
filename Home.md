@@ -1,1 +1,1 @@
-Home Page
+Wiki: [Home Page](https://github.com/Moszee/generic-sim/blob/main/wiki/Home.md)
